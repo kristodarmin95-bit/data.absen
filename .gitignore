@@ -1,0 +1,17 @@
+# Lingkungan virtual & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# DATA PRIBADI - jangan pernah di-upload ke GitHub
+*.db
+*.sqlite3
+.secret_key
+.env
+
+# Lainnya
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
